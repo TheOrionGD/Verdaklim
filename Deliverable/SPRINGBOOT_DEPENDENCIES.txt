@@ -1,12 +1,12 @@
 ================================================================================
-VERDANTIQ (ECOSPHERE) - SPRING BOOT BACKEND DEPENDENCIES GUIDE
+Verdaklim (ECOSPHERE) - SPRING BOOT BACKEND DEPENDENCIES GUIDE
 ================================================================================
 
 1. DO YOU NEED TO INSTALL SPRING BOOT DEPENDENCIES IN THIS FRONTEND REPO?
 --------------------------------------------------------------------------------
 ANSWER: NO.
 
-- This root project directory (VerdantIQ) is a Node.js / React (Vite) FRONTEND.
+- This root project directory (Verdaklim) is a Node.js / React (Vite) FRONTEND.
 - Node.js uses `npm` packages defined in `package.json`.
 - Spring Boot is a JAVA framework. Java dependencies CANNOT be installed in `package.json`.
 - Your React frontend interacts with Spring Boot via HTTP REST API calls (using fetch/axios).
@@ -19,10 +19,10 @@ ANSWER: NO.
 - Java dependencies are managed using Maven (`pom.xml`) or Gradle (`build.gradle`).
 
 
-3. REQUIRED SPRING BOOT DEPENDENCIES FOR VERDANTIQ (MONGODB BACKEND)
+3. REQUIRED SPRING BOOT DEPENDENCIES FOR Verdaklim (MONGODB BACKEND)
 --------------------------------------------------------------------------------
 When setting up your Spring Boot project (for example, via start.spring.io),
-here are the standard dependencies to include for a project like VerdantIQ:
+here are the standard dependencies to include for a project like Verdaklim:
 
 +----------------------+---------------------------------------+------------------------+----------------------------------------------------------------------------------+
 | Dependency           | Starter / Artifact Name               | On start.spring.io?    | Purpose                                                                          |
@@ -147,7 +147,7 @@ server:
 
 spring:
   application:
-    name: verdantiq-backend
+    name: Verdaklim-backend
   data:
     mongodb:
       uri: ${MONGODB_URI}
@@ -163,7 +163,7 @@ jwt:
 server.port=${PORT:8080}
 
 # Application Name
-spring.application.name=verdantiq-backend
+spring.application.name=Verdaklim-backend
 
 # MongoDB Connection String
 spring.data.mongodb.uri=${MONGODB_URI}
@@ -178,7 +178,7 @@ jwt.expiration=${JWT_EXPIRATION_MS:86400000}
 STEP 1: Generate Base Project on https://start.spring.io/
   - Project: Maven (or Gradle)
   - Language: Java (Version 17 or 21)
-  - Group: com.verdantiq (or com.ecosphere)
+  - Group: com.Verdaklim (or com.ecosphere)
   - Artifact: backend
   - Add Dependencies on start.spring.io:
       1. Spring Web

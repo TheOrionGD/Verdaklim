@@ -1,6 +1,6 @@
-# EcoSphere (VerdantIQ) — Full System Development Roadmap & Status Report
+# EcoSphere (Verdaklim) — Full System Development Roadmap & Status Report
 
-This document outlines the complete architectural roadmap of **EcoSphere (VerdantIQ)** from ideation to production deployment. It details the completed client-side spatial intelligence application and specifies the exact tech stack, microservice layers, database schemas, and ML pipelines required for backend completion.
+This document outlines the complete architectural roadmap of **EcoSphere (Verdaklim)** from ideation to production deployment. It details the completed client-side spatial intelligence application and specifies the exact tech stack, microservice layers, database schemas, and ML pipelines required for backend completion.
 
 ---
 

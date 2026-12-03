@@ -1,5 +1,5 @@
 """
-EcoSphere (VerdantIQ) GIS & Spatial Intelligence Engine
+EcoSphere (Verdaklim) GIS & Spatial Intelligence Engine
 Handles GeoJSON 2dsphere spatial calculations, geofence bounds, and OpenStreetMap coordinate helpers.
 """
 

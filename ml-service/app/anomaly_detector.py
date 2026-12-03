@@ -1,5 +1,5 @@
 """
-EcoSphere (VerdantIQ) Scikit-Learn Anomaly Detection & Explainable AI Module
+EcoSphere (Verdaklim) Scikit-Learn Anomaly Detection & Explainable AI Module
 """
 import numpy as np
 

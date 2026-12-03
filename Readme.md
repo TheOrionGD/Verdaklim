@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌿 VerdantIQ (EcoSphere)
+# 🌿 Verdaklim (EcoSphere)
 ### *Intelligent Environmental Decision Support & Sustainability Intelligence Platform*
 
 [![Build Status](https://img.shields.io/badge/Build-Passing-10B981?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/)
@@ -35,22 +35,22 @@
 
 ## 📌 Executive Summary
 
-**VerdantIQ (EcoSphere)** is an intelligent environmental sustainability platform that transforms conventional carbon footprint tracking into a proactive, **environmental decision-support system**. Rather than merely recording historical environmental data, the platform continuously analyzes user activities, predicts future environmental impact, simulates sustainability scenarios, and delivers personalized recommendations backed by **explainable AI explanations**.
+**Verdaklim (EcoSphere)** is an intelligent environmental sustainability platform that transforms conventional carbon footprint tracking into a proactive, **environmental decision-support system**. Rather than merely recording historical environmental data, the platform continuously analyzes user activities, predicts future environmental impact, simulates sustainability scenarios, and delivers personalized recommendations backed by **explainable AI explanations**.
 
 The system integrates environmental monitoring, predictive analytics, household digital twin simulation, community participation, explainable intelligence, and adaptive dashboards into a unified platform tailored for individuals, households, educational institutions, and municipalities.
 
 > [!NOTE]
-> **Key Paradigm Shift:** Existing solutions act as *passive calculators* that report past emissions. VerdantIQ operates as an *active intelligent coach* that forecasts impact and optimizes multi-resource choices before decisions are made.
+> **Key Paradigm Shift:** Existing solutions act as *passive calculators* that report past emissions. Verdaklim operates as an *active intelligent coach* that forecasts impact and optimizes multi-resource choices before decisions are made.
 
 ---
 
 ## 🏛️ Government Policies, UN SDGs & Regulatory Compliance
 
-VerdantIQ is architected to align directly with national sustainability policies, international environmental standards, and United Nations Sustainable Development Goals (SDGs), ensuring that personal and institutional actions translate into measurable policy outcomes.
+Verdaklim is architected to align directly with national sustainability policies, international environmental standards, and United Nations Sustainable Development Goals (SDGs), ensuring that personal and institutional actions translate into measurable policy outcomes.
 
 ### 🌐 United Nations Sustainable Development Goals (UN SDGs) Alignment
 
-| UN SDG Target | Policy Objective | VerdantIQ System Implementation |
+| UN SDG Target | Policy Objective | Verdaklim System Implementation |
 | :--- | :--- | :--- |
 | ⚡ **SDG 7: Affordable & Clean Energy** | Promote renewable adoption & energy efficiency | Household Digital Twin energy simulation & peak-load electricity forecasting |
 | 🏙️ **SDG 11: Sustainable Cities & Communities** | Enhance green urban spaces & community action | Institutional campus analytics, tree plantation verification & local AQI intelligence |
@@ -61,7 +61,7 @@ VerdantIQ is architected to align directly with national sustainability policies
 ### 📜 Government & International Regulatory Policies Maintained
 
 > [!NOTE]
-> **Regulatory Integration:** VerdantIQ enforces standardized carbon emission factors, LCA methodologies, and waste management classifications recognized by regulatory bodies and international standards organizations.
+> **Regulatory Integration:** Verdaklim enforces standardized carbon emission factors, LCA methodologies, and waste management classifications recognized by regulatory bodies and international standards organizations.
 
 #### 1. 🇮🇳 India Mission LiFE (Lifestyle for Environment) & NAPCC
 - **Policy Framework:** NITI Aayog Mission LiFE directives promoting citizen-led environmental action.
@@ -102,7 +102,7 @@ Current research and commercial solutions generally provide carbon calculators, 
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │                                CURRENT RESEARCH GAP                                    │
 ├───────────────────────────────────┬────────────────────────────────────────────────────┤
-│ ❌ Missing Capabilities           │ 🟢 VerdantIQ Integrated Innovations                │
+│ ❌ Missing Capabilities           │ 🟢 Verdaklim Integrated Innovations                │
 ├───────────────────────────────────┼────────────────────────────────────────────────────┤
 │ • Continuous Behavior Learning    │ • ML Behavioral Pattern Mining Engine              │
 │ • Future Environmental Prediction │ • Multi-Resource Predictive Regressors             │
@@ -142,7 +142,7 @@ Most current sustainability apps offer:
 
 ## 🚀 Proposed System & Architectural Breakdown
 
-**VerdantIQ** is an ML-driven Environmental Decision Support Platform that continuously monitors environmental activities, learns behavioral patterns, predicts future impact, simulates sustainability improvements, optimizes environmental decisions, verifies eco-friendly activities, and delivers adaptive AI-powered guidance.
+**Verdaklim** is an ML-driven Environmental Decision Support Platform that continuously monitors environmental activities, learns behavioral patterns, predicts future impact, simulates sustainability improvements, optimizes environmental decisions, verifies eco-friendly activities, and delivers adaptive AI-powered guidance.
 
 ### ⚙️ High-Level Functional Workflow
 
@@ -172,7 +172,7 @@ flowchart TD
 
 ## 📊 Capability Comparison Matrix
 
-| Capability | Standard Platforms | Commercial Apps | VerdantIQ (EcoSphere) |
+| Capability | Standard Platforms | Commercial Apps | Verdaklim (EcoSphere) |
 | :--- | :---: | :---: | :---: |
 | **Carbon Footprint Tracking** | 🟢 Included | 🟢 Included | 🟢 Integrated |
 | **Daily Activity Logging** | 🟢 Included | 🟢 Included | 🟢 Automated & Verified |
@@ -270,7 +270,7 @@ flowchart TD
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                                 VERDANTIQ TECH MATRIX                                  │
+│                                 Verdaklim TECH MATRIX                                  │
 ├───────────────────┬────────────────────────────────────────────────────────────────────┤
 │ 💻 Frontend       │ Next.js 14, TypeScript, Tailwind CSS, Material UI, ECharts, Leaflet │
 │ ⚙️ Backend Core   │ Spring Boot 3.2, Spring Security, JWT, Spring Data MongoDB, Maven │
@@ -340,7 +340,7 @@ flowchart TD
 ## 🤖 AI vs. Machine Learning Separation Architecture
 
 > [!TIP]
-> **Technical Precision:** In VerdantIQ, **AI does not calculate numbers**. ML handles numeric regression and pattern recognition, while Generative AI performs human-level reasoning, trade-off explanation, and natural language communication.
+> **Technical Precision:** In Verdaklim, **AI does not calculate numbers**. ML handles numeric regression and pattern recognition, while Generative AI performs human-level reasoning, trade-off explanation, and natural language communication.
 
 ```mermaid
 sequenceDiagram
@@ -368,11 +368,11 @@ sequenceDiagram
 
 ## 👥 Project Team & Responsibilities
 
-The development of VerdantIQ is executed by a 4-member engineering team:
+The development of Verdaklim is executed by a 4-member engineering team:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                              VERDANTIQ TEAM MATRIX                                     │
+│                              Verdaklim TEAM MATRIX                                     │
 ├──────────────────────┬────────────────────────┬────────────────────────────────────────┤
 │ Member               │ Assigned Role          │ Technical Responsibilities             │
 ├──────────────────────┼────────────────────────┼────────────────────────────────────────┤
@@ -426,8 +426,8 @@ The development of VerdantIQ is executed by a 4-member engineering team:
 
 <div align="center">
 
-**VerdantIQ (EcoSphere)** • Developed with ❤️ for Sustainable Future Research
+**Verdaklim (EcoSphere)** • Developed with ❤️ for Sustainable Future Research
 
-[⬆ Back to Top](#-verdantiq-ecosphere)
+[⬆ Back to Top](#-Verdaklim-ecosphere)
 
 </div>

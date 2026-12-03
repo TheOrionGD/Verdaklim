@@ -1,5 +1,5 @@
 """
-EcoSphere (VerdantIQ) XGBoost Time-Series Consumption Forecaster
+EcoSphere (Verdaklim) XGBoost Time-Series Consumption Forecaster
 """
 import numpy as np
 import pandas as pd

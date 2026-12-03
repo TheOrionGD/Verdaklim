@@ -1,6 +1,6 @@
 # EcoSphere — System Workflows and User Interface Specification
 
-EcoSphere (VerdantIQ) is a machine learning-driven Environmental Decision Support and Sustainability Intelligence Platform. This document outlines the end-to-end operational workflows of the system and details the application's pages, features, interactive actions, and underlying system behaviors.
+EcoSphere (Verdaklim) is a machine learning-driven Environmental Decision Support and Sustainability Intelligence Platform. This document outlines the end-to-end operational workflows of the system and details the application's pages, features, interactive actions, and underlying system behaviors.
 
 > [!NOTE]
 > **Implementation Status (Phases 0–10 Completed ✅)**:

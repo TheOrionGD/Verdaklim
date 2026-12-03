@@ -1,5 +1,5 @@
 ================================================================================
-VERDANTIQ (ECOSPHERE) - PYTHON FASTAPI ML MICROSERVICE GUIDE
+Verdaklim (ECOSPHERE) - PYTHON FASTAPI ML MICROSERVICE GUIDE
 ================================================================================
 
 1. WHAT IS THE PURPOSE OF THE PYTHON SERVICE?

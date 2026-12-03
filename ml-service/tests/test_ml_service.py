@@ -59,7 +59,7 @@ def test_groq_assistant_grounding():
     assert "message" in res
     assert "chips" in res
     assert "chart_spec" in res
-    assert "HVAC Spike" in res["message"] or "VerdantIQ" in res["message"]
+    assert "HVAC Spike" in res["message"] or "Verdaklim" in res["message"]
 
 
 def test_groq_assistant_guardrail_offtopic():

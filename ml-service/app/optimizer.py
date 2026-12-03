@@ -1,5 +1,5 @@
 """
-EcoSphere (VerdantIQ) Google OR-Tools MILP Constraint Solver
+EcoSphere (Verdaklim) Google OR-Tools MILP Constraint Solver
 Solves multi-objective sustainability optimization problems under financial budget and carbon offset constraints.
 Note: Action catalog cost/impact figures are starting estimates and should be replaced with verified sourced data in production.
 """

@@ -43,7 +43,7 @@ export const LoginPage = () => {
             <h1 className="text-xl font-black text-white tracking-tight flex items-center gap-2">
               EcoSphere <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">RBAC Security v3.0</span>
             </h1>
-            <p className="text-xs text-slate-400 font-medium">VerdantIQ Sustainability Intelligence Platform</p>
+            <p className="text-xs text-slate-400 font-medium">Verdaklim Sustainability Intelligence Platform</p>
           </div>
         </div>
 
@@ -284,7 +284,7 @@ export const LoginPage = () => {
 
       {/* Footer Status */}
       <footer className="px-8 py-6 border-t border-slate-900 text-center text-xs text-slate-500 z-20">
-        EcoSphere Multi-Tenant Platform • Role-Based Access Control (RBAC) Architecture • Powered by VerdantIQ Intelligence
+        EcoSphere Multi-Tenant Platform • Role-Based Access Control (RBAC) Architecture • Powered by Verdaklim Intelligence
       </footer>
     </div>
   );

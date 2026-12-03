@@ -1,5 +1,5 @@
 /**
- * EcoSphere (VerdantIQ) Live Data API Service Layer
+ * EcoSphere (Verdaklim) Live Data API Service Layer
  * Drives real statistical data from:
  *   - Spring Boot Core Backend (Port 8080)
  *   - FastAPI ML & OR-Tools Optimization Service (Port 8000)

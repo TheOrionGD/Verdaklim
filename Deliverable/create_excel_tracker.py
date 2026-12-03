@@ -3,7 +3,7 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 from openpyxl.formatting.rule import CellIsRule
 
-def build_verdantiq_tracker():
+def build_verdaklim_tracker():
     wb = openpyxl.Workbook()
     
     # ----------------------------------------------------
@@ -63,13 +63,13 @@ def build_verdantiq_tracker():
     ws_dash.title = "Overview & Team Matrix"
     ws_dash.views.sheetView[0].showGridLines = True
     
-    ws_dash.cell(row=2, column=2, value="🌱 VerdantIQ (EcoSphere) — System Tracking & Management Hub").font = title_font
+    ws_dash.cell(row=2, column=2, value="🌱 Verdaklim (EcoSphere) — System Tracking & Management Hub").font = title_font
     ws_dash.cell(row=3, column=2, value="Comprehensive Project Roadmap, Workflow Stage Checklist, System Bug Tracking & Component Registry").font = subtitle_font
     
     # Project Summary Card
     ws_dash.cell(row=5, column=2, value="PROJECT METADATA").font = section_font
     metadata = [
-        ("Project Name:", "VerdantIQ (EcoSphere) Sustainability Intelligence Platform"),
+        ("Project Name:", "Verdaklim (EcoSphere) Sustainability Intelligence Platform"),
         ("System Lead / Solution Architect:", "Grish Narayanan S"),
         ("Frontend & UI/UX Engineer:", "Gangash"),
         ("Software Developer & Tester:", "Girijesh"),
@@ -177,7 +177,7 @@ def build_verdantiq_tracker():
     ws_gantt = wb.create_sheet(title="🗓️ Gantt Chart & Roadmap")
     ws_gantt.views.sheetView[0].showGridLines = True
     
-    ws_gantt.cell(row=2, column=2, value="🗓️ VerdantIQ System Development Roadmap & Gantt Schedule").font = title_font
+    ws_gantt.cell(row=2, column=2, value="🗓️ Verdaklim System Development Roadmap & Gantt Schedule").font = title_font
     ws_gantt.cell(row=3, column=2, value="Phase-by-phase timeline, task ownership, duration in days, completion percentage, and 12-week schedule grid").font = subtitle_font
     
     gantt_headers = [
@@ -273,7 +273,7 @@ def build_verdantiq_tracker():
     ws_wf = wb.create_sheet(title="📋 Stage & Workflow Checklist")
     ws_wf.views.sheetView[0].showGridLines = True
 
-    ws_wf.cell(row=2, column=2, value="📋 VerdantIQ Stage & Workflow Execution Checklist").font = title_font
+    ws_wf.cell(row=2, column=2, value="📋 Verdaklim Stage & Workflow Execution Checklist").font = title_font
     ws_wf.cell(row=3, column=2, value="Granular task breakdown across system stages: Design, Dev/Build, AI/ML, Testing & Release").font = subtitle_font
     
     wf_headers = ["Stage", "Sub-Stage / Area", "Step / Action Item", "Status", "Owner", "Priority", "Comment / Verification Note"]
@@ -381,7 +381,7 @@ def build_verdantiq_tracker():
     ws_bug = wb.create_sheet(title="🐛 System Bug & Change Log")
     ws_bug.views.sheetView[0].showGridLines = True
 
-    ws_bug.cell(row=2, column=2, value="🐛 VerdantIQ System Bug, Defect & Architectural Change Log").font = title_font
+    ws_bug.cell(row=2, column=2, value="🐛 Verdaklim System Bug, Defect & Architectural Change Log").font = title_font
     ws_bug.cell(row=3, column=2, value="Git commit-level issue tracking, root cause analysis, developer assignment, and resolution history").font = subtitle_font
     
     bug_headers = [
@@ -479,7 +479,7 @@ def build_verdantiq_tracker():
     ws_mod = wb.create_sheet(title="🗂️ System Modules & Registry")
     ws_mod.views.sheetView[0].showGridLines = True
 
-    ws_mod.cell(row=2, column=2, value="🗂️ VerdantIQ Application Modules & Subsystem Registry").font = title_font
+    ws_mod.cell(row=2, column=2, value="🗂️ Verdaklim Application Modules & Subsystem Registry").font = title_font
     ws_mod.cell(row=3, column=2, value="Overview of system microservices, frontend nodes, database collections, and technical leads").font = subtitle_font
 
     mod_headers = [
@@ -615,9 +615,9 @@ def build_verdantiq_tracker():
     ws_bug.column_dimensions['L'].width = 12
     ws_bug.column_dimensions['M'].width = 14
 
-    output_path = "o:\\PROJECTS\\VerdantIQ\\Deliverable\\VerdantIQ_System_Tracker_and_Roadmap.xlsx"
+    output_path = "o:\\PROJECTS\\Verdaklim\\Deliverable\\Verdaklim_System_Tracker_and_Roadmap.xlsx"
     wb.save(output_path)
     print(f"Successfully generated Excel file at: {output_path}")
 
 if __name__ == "__main__":
-    build_verdantiq_tracker()
+    build_verdaklim_tracker()

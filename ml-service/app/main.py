@@ -19,7 +19,7 @@ PORT = int(os.getenv("PORT", 8000))
 HOST = os.getenv("HOST", "0.0.0.0")
 
 app = FastAPI(
-    title="EcoSphere (VerdantIQ) ML & Optimization Service",
+    title="EcoSphere (Verdaklim) ML & Optimization Service",
     description="FastAPI service for XGBoost forecasts, scikit-learn anomaly detection, Google OR-Tools MILP optimization, and Groq LLM Assistant.",
     version="1.0.0",
 )

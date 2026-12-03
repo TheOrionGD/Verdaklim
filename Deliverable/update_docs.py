@@ -2,20 +2,20 @@ import pptx
 import docx
 
 def update_docx():
-    docx_path = 'o:/PROJECTS/VerdantIQ/Deliverable/Write UP.docx'
+    docx_path = 'o:/PROJECTS/Verdaklim/Deliverable/Write UP.docx'
     doc = docx.Document(docx_path)
     
     # Update Paragraph 7 (Project Title)
     for p in doc.paragraphs:
         if 'Title of the Project' in p.text:
-            p.text = 'Title of the Project\t:\tEcoSphere (VerdantIQ)'
+            p.text = 'Title of the Project\t:\tEcoSphere (Verdaklim)'
             
         if 'ABSTRACT' in p.text:
             continue
             
         if 'Conventional environmental sustainability platforms are limited' in p.text:
             p.text = (
-                "     Conventional environmental sustainability platforms are limited by historical logging, manual data entry, and generic recommendations, leaving a critical research gap in active, personalized decision support and multi-resource optimization. To address these limitations, this project implements EcoSphere (VerdantIQ), a fully realized, machine learning-driven environmental decision support platform designed to transition sustainability management from passive tracking to proactive optimization.\n\n"
+                "     Conventional environmental sustainability platforms are limited by historical logging, manual data entry, and generic recommendations, leaving a critical research gap in active, personalized decision support and multi-resource optimization. To address these limitations, this project implements EcoSphere (Verdaklim), a fully realized, machine learning-driven environmental decision support platform designed to transition sustainability management from passive tracking to proactive optimization.\n\n"
                 "     The architecture employs a React 18 Spatial Canvas client interface equipped with the Emerald Oasis design system, a Groq AI floating Omnibar command center, and a 3-mode view switcher (Spatial Canvas, Executive Desktop Dashboard, and Touch Mobile App). The client communicates with a Spring Boot 3.2 core middleware gateway utilizing Spring Security with JWT authentication and Spring Data MongoDB. Spatial features are managed via MongoDB native 2dsphere GeoJSON indexing ($geoWithin campus geofencing verification), paired with MinIO / AWS S3 object storage integrated with Tesseract OCR for automated utility bill text parsing.\n\n"
                 "     The intelligence tier consists of a Python 3.11 FastAPI microservice deploying XGBoost regression models for 30-day resource consumption forecasting, scikit-learn IsolationForest for usage anomaly detection, and a Google OR-Tools Mixed-Integer Linear Programming (MILP) solver to evaluate multivariable trade-offs between carbon emissions, utility usage, and financial budgets. Generative AI reasoning is powered by a Groq API Gateway (Llama-3.3-70b-versatile) equipped with a local grounded fallback engine to deliver explainable recommendations without service interruption. The platform also includes real-time Server-Sent Events (SSE) notification streaming, system telemetry monitoring, and an automated Apache PDFBox executive report generator. The complete system has been fully verified across a 36-endpoint automated integration test suite and orchestrated via a multi-service PowerShell launcher."
             )
@@ -28,7 +28,7 @@ def update_docx():
 
 
 def update_pptx():
-    pptx_path = 'o:/PROJECTS/VerdantIQ/Deliverable/EcoSphere_Proposal_Review.pptx'
+    pptx_path = 'o:/PROJECTS/Verdaklim/Deliverable/EcoSphere_Proposal_Review.pptx'
     prs = pptx.Presentation(pptx_path)
     
     # Helper to replace text in shape paragraph while preserving font size if possible
@@ -41,7 +41,7 @@ def update_pptx():
         if shape.has_text_frame:
             for p in shape.text_frame.paragraphs:
                 if 'EcoSphere' in p.text and 'Platform' in p.text:
-                    p.text = 'EcoSphere (VerdantIQ) — Machine Learning-Driven Environmental Decision Support Platform'
+                    p.text = 'EcoSphere (Verdaklim) — Machine Learning-Driven Environmental Decision Support Platform'
                 elif 'Proposed Project Review' in p.text or 'Implementation' in p.text:
                     p.text = 'Full System Architectural Implementation & Review'
 
@@ -59,7 +59,7 @@ def update_pptx():
         if shape.has_text_frame:
             for p in shape.text_frame.paragraphs:
                 if 'Gemini/OpenAI' in p.text or 'PostgreSQL' in p.text:
-                    p.text = 'Solution Positioning: VerdantIQ integrates React 18 Spatial Canvas, MongoDB 2dsphere spatial geofencing, Google OR-Tools MILP optimization, and Groq AI LLM decision explanations.'
+                    p.text = 'Solution Positioning: Verdaklim integrates React 18 Spatial Canvas, MongoDB 2dsphere spatial geofencing, Google OR-Tools MILP optimization, and Groq AI LLM decision explanations.'
 
     # Slide 5: Core Features
     s5 = prs.slides[4]
@@ -218,7 +218,7 @@ def update_pptx():
                 if 'PROTOTYPING & R&D' in p.text:
                     p.text = 'PRODUCTION RELEASE & DEPLOYMENT'
                 elif 'The EcoSphere Intelligent Environmental Decision Support proposal is highly viable' in p.text:
-                    p.text = 'The EcoSphere (VerdantIQ) Intelligent Environmental Decision Support Platform has been fully developed, integrated, and verified across all 36 microservice endpoints. Built on a modular, enterprise stack (React 18 Spatial Canvas, Spring Boot 3.2, MongoDB 2dsphere, FastAPI, Google OR-Tools MILP, Groq AI LLM Gateway, and MinIO S3 OCR), it successfully delivers behavior learning, time-series forecasting, multi-resource solving, and verified activity loops.'
+                    p.text = 'The EcoSphere (Verdaklim) Intelligent Environmental Decision Support Platform has been fully developed, integrated, and verified across all 36 microservice endpoints. Built on a modular, enterprise stack (React 18 Spatial Canvas, Spring Boot 3.2, MongoDB 2dsphere, FastAPI, Google OR-Tools MILP, Groq AI LLM Gateway, and MinIO S3 OCR), it successfully delivers behavior learning, time-series forecasting, multi-resource solving, and verified activity loops.'
                 elif '✓  Proven PostgreSQL relational schema' in p.text:
                     p.text = '✓  Proven MongoDB 2dsphere GeoJSON spatial database'
                 elif '✓  Gemini explanation generation prompts' in p.text:
@@ -230,7 +230,7 @@ def update_pptx():
         if shape.has_text_frame:
             for p in shape.text_frame.paragraphs:
                 if 'EcoSphere moves to Phase 1' in p.text:
-                    p.text = 'EcoSphere (VerdantIQ) System — Fully Completed & Verified ✅'
+                    p.text = 'EcoSphere (Verdaklim) System — Fully Completed & Verified ✅'
                 elif 'Focus: DB Design & Core API Gateways' in p.text:
                     p.text = 'Status: 100% Endpoint Verification | Stack: React Spatial UI, Spring Boot 3.2, FastAPI, MongoDB, MinIO S3, Groq AI | Automated PowerShell System Launcher Ready'
 

@@ -1,6 +1,6 @@
-# EcoSphere (VerdantIQ) MongoDB Database Schema Specification
+# EcoSphere (Verdaklim) MongoDB Database Schema Specification
 
-This document details the MongoDB collections, document models, geospatial indexes, and index justifications for EcoSphere (VerdantIQ).
+This document details the MongoDB collections, document models, geospatial indexes, and index justifications for EcoSphere (Verdaklim).
 
 ## 1. Collections Overview
 
@@ -65,7 +65,7 @@ This document details the MongoDB collections, document models, geospatial index
   "userId": "usr-std-user-1",
   "challengeId": "chal-1",
   "institutionId": "inst-seed-101",
-  "photoUrl": "https://storage.verdantiq.io/evidence/tree-1.jpg",
+  "photoUrl": "https://storage.Verdaklim.io/evidence/tree-1.jpg",
   "status": "PENDING",
   "timestamp": "2026-07-28T12:00:00Z"
 }

@@ -33,7 +33,7 @@ export const DesktopView = ({ children }) => {
             <h1 className="text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
               EcoSphere <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">RBAC System v3.0</span>
             </h1>
-            <p className="text-[11px] text-slate-400 font-medium">VerdantIQ Multi-Tenant Platform</p>
+            <p className="text-[11px] text-slate-400 font-medium">Verdaklim Multi-Tenant Platform</p>
           </div>
         </div>
 

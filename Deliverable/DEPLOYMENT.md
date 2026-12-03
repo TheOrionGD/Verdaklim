@@ -1,4 +1,4 @@
-# EcoSphere (VerdantIQ) Deployment Guide
+# EcoSphere (Verdaklim) Deployment Guide
 
 This document outlines deployment procedures for Spring Boot backend, FastAPI ML service, and MongoDB Atlas database.
 

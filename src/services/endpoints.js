@@ -1,5 +1,5 @@
 /**
- * EcoSphere (VerdantIQ) System REST API Endpoint Constants
+ * EcoSphere (Verdaklim) System REST API Endpoint Constants
  * Maps client REST calls directly to live microservices:
  * - Spring Boot Core REST Microservices (Port 8080)
  * - FastAPI Machine Learning & OR-Tools Service (Port 8000)

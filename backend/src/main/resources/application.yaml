@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: verdantiq-backend
+    name: verdaklim-backend
   data:
     mongodb:
       database: ecosphere

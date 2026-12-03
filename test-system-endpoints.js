@@ -1,5 +1,5 @@
 /**
- * EcoSphere (VerdantIQ) — Unified System Endpoints Integration Test Suite
+ * EcoSphere (Verdaklim) — Unified System Endpoints Integration Test Suite
  *
  * This script tests connectivity, data serialization, and response contracts
  * across all microservice layers:
@@ -99,7 +99,7 @@ async function request(baseUrl, endpoint, options = {}) {
 async function testAuthEndpoints() {
   logHeader('1. Testing Auth & User Management Endpoints (Spring Boot)');
 
-  const testEmail = `test.user.${Date.now()}@verdantiq.io`;
+  const testEmail = `test.user.${Date.now()}@verdaklim.io`;
   const testPassword = 'Password123!';
 
   // POST /api/v1/auth/register
@@ -375,7 +375,7 @@ function printSummaryTable() {
 // --- Main Runner ---
 
 async function main() {
-  console.log(`${COLORS.bright}${COLORS.magenta}EcoSphere (VerdantIQ) — Multi-Service Endpoints Tester${COLORS.reset}`);
+  console.log(`${COLORS.bright}${COLORS.magenta}EcoSphere (Verdaklim) — Multi-Service Endpoints Tester${COLORS.reset}`);
   console.log(`Target Spring Boot : ${BACKEND_URL}`);
   console.log(`Target FastAPI ML   : ${ML_SERVICE_URL}`);
 

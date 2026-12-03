@@ -1,4 +1,4 @@
-# EcoSphere (VerdantIQ) — Phased System Build Prompts
+# EcoSphere (Verdaklim) — Phased System Build Prompts
 
 Status snapshot (per your update):
 - ✅ Phase 0: Repo Audit — complete
@@ -22,7 +22,7 @@ Each phase below is a standalone, copy-pasteable prompt for an AI coding tool (C
 ## Phase 0 — Repo Audit (run this first, always)
 
 ```text
-Before writing any code, inspect the current repository structure for VerdantIQ/EcoSphere.
+Before writing any code, inspect the current repository structure for Verdaklim/EcoSphere.
 List what exists in ./backend (Spring Boot), ./ml-service (FastAPI), and any database
 connection/config files already present. Report:
 1. Which files/classes/modules already exist vs. are stubs vs. are missing entirely.
@@ -38,7 +38,7 @@ Do not generate new code yet — output a short status report and a proposed bui
 ## Phase 1 — Auth & User Management (Spring Boot)
 
 ```text
-Implement authentication and RBAC for the VerdantIQ Spring Boot backend (Java 21,
+Implement authentication and RBAC for the Verdaklim Spring Boot backend (Java 21,
 Spring Boot 3.2, MongoDB, JWT via jjwt 0.12.5 — see SPRINGBOOT_DEPENDENCIES.txt for
 exact dependency versions).
 
@@ -68,7 +68,7 @@ Do not claim endpoints are "production-ready" in comments — mark any shortcuts
 ## Phase 2 — Database Schema & Geospatial Setup (MongoDB)
 
 ```text
-Set up MongoDB collections and indexes for VerdantIQ using Spring Data MongoDB.
+Set up MongoDB collections and indexes for Verdaklim using Spring Data MongoDB.
 
 Build:
 1. Document models: User, HouseholdTwin, ActivityLog, Challenge, Verification,
@@ -94,7 +94,7 @@ against endpoints.js / apiService.js in the frontend repo if available.
 ## Phase 3 — Core Activity, Onboarding & Community Services (Spring Boot)
 
 ```text
-Implement the remaining Spring Boot REST services for VerdantIQ.
+Implement the remaining Spring Boot REST services for Verdaklim.
 
 Build:
 1. POST /api/v1/onboarding — accepts household size, diet type, utility bill
@@ -122,7 +122,7 @@ where relevant (e.g. only INSTITUTION_ADMIN can approve/reject).
 ## Phase 4 — File Management (MinIO / S3 + OCR)
 
 ```text
-Add file storage and OCR to VerdantIQ.
+Add file storage and OCR to Verdaklim.
 
 Build:
 1. MinIO (S3-compatible) client configuration in Spring Boot with buckets:
@@ -230,7 +230,7 @@ Build:
 ## Phase 8 — Generative AI Layer (Groq)
 
 ```text
-Wire the Groq LLM into VerdantIQ as a real reasoning layer, not just an API
+Wire the Groq LLM into Verdaklim as a real reasoning layer, not just an API
 key placeholder.
 
 Build:
@@ -256,7 +256,7 @@ Build:
 ## Phase 9 — Notifications
 
 ```text
-Add a notification service to VerdantIQ.
+Add a notification service to Verdaklim.
 
 Build:
 1. Notification document model (userId, type, message, read, createdAt) in
@@ -296,7 +296,7 @@ Build:
 ## Phase 11 — Testing & Deployment
 
 ```text
-Set up automated testing and deployment for VerdantIQ.
+Set up automated testing and deployment for Verdaklim.
 
 Build:
 1. Backend: JUnit 5 + Mockito unit tests for each service from Phases 1–5;

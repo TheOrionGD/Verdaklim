@@ -1,5 +1,5 @@
 """
-EcoSphere (VerdantIQ) Groq LLM Grounded Assistant Gateway
+EcoSphere (Verdaklim) Groq LLM Grounded Assistant Gateway
 Provides AI-powered natural language reasoning grounded strictly in real user context (Activity Logs, Scikit-Learn Anomaly Detection, OR-Tools MILP Roadmap).
 """
 
@@ -34,7 +34,7 @@ def generate_grounded_assistant_response(
     # Multi-turn history processing (last 6 turns max)
     history_turns = conversation_history[-6:] if conversation_history else []
 
-    system_prompt = f"""You are the VerdantIQ EcoSphere AI Assistant, an expert advisor in urban sustainability, carbon offset optimization, and energy efficiency.
+    system_prompt = f"""You are the Verdaklim EcoSphere AI Assistant, an expert advisor in urban sustainability, carbon offset optimization, and energy efficiency.
 
 TOPIC GUARDRAIL RULE:
 You MUST ONLY answer questions related to energy conservation, waste reduction, water management, transport efficiency, carbon footprints, climate impact, and EcoSphere platform features.
@@ -102,7 +102,7 @@ Do NOT wrap the JSON output in triple backtick markdown codeblocks. Output plain
     offtopic_keywords = ["medical", "doctor", "medicine", "crypto", "stock market", "recipe", "politics", "president"]
     if any(kw in query_lower for kw in offtopic_keywords):
         return {
-            "message": "🌱 **VerdantIQ Assistant Notice:**\n\nI can only assist with sustainability, energy efficiency, carbon footprint tracking, and EcoSphere platform features. Please ask me questions about your energy usage, carbon offset roadmap, or eco-challenges!",
+            "message": "🌱 **Verdaklim Assistant Notice:**\n\nI can only assist with sustainability, energy efficiency, carbon footprint tracking, and EcoSphere platform features. Please ask me questions about your energy usage, carbon offset roadmap, or eco-challenges!",
             "chips": ["Show my carbon offset summary", "What is my top optimization action?", "Why did my energy spike?"],
             "chart_spec": {"title": "", "type": "bar", "series": []}
         }

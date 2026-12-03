@@ -1,5 +1,5 @@
 # ==============================================================================
-# EcoSphere (VerdantIQ) — Phase 11 Multi-Layer System Launcher & Test Runner
+# EcoSphere (Verdaklim) — Phase 11 Multi-Layer System Launcher & Test Runner
 # ==============================================================================
 # This PowerShell script initializes all microservice layers and UI spatial engine
 # in separate, dedicated terminal windows with a 5000ms (5-second) delay between
@@ -19,7 +19,7 @@ if ((Split-Path -Path $ScriptDir -Leaf) -eq "Deliverable") {
 }
 
 Write-Host "==============================================================================" -ForegroundColor Cyan
-Write-Host "  EcoSphere (VerdantIQ) — Phase 11 System Initializer & Integration Suite" -ForegroundColor Cyan
+Write-Host "  EcoSphere (Verdaklim) — Phase 11 System Initializer & Integration Suite" -ForegroundColor Cyan
 Write-Host "==============================================================================" -ForegroundColor Cyan
 Write-Host "Project Root Directory : $RootDir" -ForegroundColor Gray
 Write-Host "Script Location        : $ScriptDir" -ForegroundColor Gray
